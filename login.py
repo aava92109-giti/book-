@@ -1,7 +1,8 @@
-username = input("Username: ")
-password = input("Password: ")
+username = input("Choose a username: ")
+password = input("Choose a password: ")
 
-if username == "ava" and password == "1234":
-    print("Login successful!")
+if len(password) >= 4:
+    print("Registration successful!")
+    print("Welcome", username)
 else:
-    print("Invalid username or password!")
+    print("Password must be at least 4 characters!")
